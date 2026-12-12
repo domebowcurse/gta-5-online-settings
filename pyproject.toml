@@ -1,0 +1,18 @@
+[project]
+name = "gta-5-online-settings"
+version = "0.3.0"
+description = "Sample preset printer for GTA 5 Online"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+gta-5-online-settings = "gta_5_online_settings.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# cd8y-3ea2
+# 28r78w
