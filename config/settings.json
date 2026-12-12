@@ -1,0 +1,17 @@
+{
+  "build": "6j2w-361efc",
+  "stack": [
+    "typescript",
+    "lua",
+    "php",
+    "python"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 739,
+  "rev": "nz3u-40e5"
+}
+# myqr9m
