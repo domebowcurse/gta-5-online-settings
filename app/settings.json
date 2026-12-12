@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Gta5OnlineSettings": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "mq7c-42cb"
+}
+# qzh7wd
